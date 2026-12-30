@@ -1,7 +1,26 @@
 {
-  "data": [],
+  "data": [
+    {
+      "id": "altworthy",
+      "handle": "altworthy",
+      "name": "Altworthy",
+      "description": "Compare alternatives to Big Tech apps and check ownership against dated sources. Lookups are free. Use a client with OAuth for contributions.",
+      "requires_oauth": false,
+      "transport_type": "http",
+      "mcp_host": "https://altworthy.com/mcp",
+      "official": false,
+      "tags": [
+        "search",
+        "software",
+        "ownership"
+      ],
+      "meta": {
+        "setup_guide_url": "https://altworthy.com/agents"
+      }
+    }
+  ],
   "meta": {
-    "total": 0,
+    "total": 1,
     "page": 1,
     "size": 1,
     "total_pages": 1
